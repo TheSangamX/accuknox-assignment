@@ -11,7 +11,7 @@
 
 ## Q2. LLM chatbot architecture
 
-I am using my own project, neo-rag, as the example. It answers questions about an insurance company, and all it knows comes from 85 public documents.
+I am using my own project, neo-rag, as the example. It answers questions about an insurance broker, and all it knows comes from 85 public documents.
 
 ### Diagram
 
