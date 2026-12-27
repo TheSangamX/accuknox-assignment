@@ -40,11 +40,13 @@ Before any of this works, `ingest.py` has to run once. It makes embeddings of th
 
 ### What it has and what is missing
 
-Every answer comes from the documents and shows its sources. I also wrote a script that tests the search. It ran 35 questions, and for all 35 the search found at least one correct document. The script does not check the final answer, so I still have no test for that part.
+The prompt asks the chatbot to answer only from the provided documents, but it can still sometimes give incorrect answers. I created the evaluation script with the help of AI to test the document retrieval process. It ran 35 questions, and for all 35 the search found at least one correct document. The script does not check the final answer, so I still have no test for that part.
 
 There is also no login, no rate limit, and no memory of earlier questions.
 
 ### Security
+
+A document may contain hidden instructions that can trick the chatbot into following them. A prompt alone is not enough, so documents should be treated only as data and collected from trusted sources.
 
 A question must be 2 to 500 characters long. This check has a small gap: if someone sends two spaces, it passes, because my code removes the spaces only after checking the length.
 
